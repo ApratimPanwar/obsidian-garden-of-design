@@ -1,0 +1,331 @@
+/* Garden of Design - Obsidian Plugin Styles */
+
+.garden-root {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #050508;
+  font-family: 'Courier New', monospace;
+  color: #fff;
+}
+
+/* ── Sidebar ── */
+.garden-sidebar {
+  width: 240px;
+  min-width: 240px;
+  background: rgba(10, 10, 18, 0.95);
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+  overflow-y: auto;
+  padding: 16px;
+  z-index: 10;
+}
+
+.garden-sidebar-header h3 {
+  font-size: 14px;
+  letter-spacing: 3px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.6);
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.garden-search-wrap {
+  margin-bottom: 16px;
+}
+
+.garden-search {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  padding: 8px 12px;
+  color: #fff;
+  font-family: inherit;
+  font-size: 11px;
+  letter-spacing: 1px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.garden-search:focus {
+  border-color: #ff8c42;
+}
+
+.garden-search::placeholder {
+  color: rgba(255, 255, 255, 0.25);
+}
+
+.garden-sidebar-section {
+  font-size: 9px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.3);
+  margin: 16px 0 8px 0;
+  font-weight: 400;
+}
+
+.garden-folder-list,
+.garden-tag-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.garden-folder-item,
+.garden-tag-item {
+  font-size: 11px;
+  padding: 5px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255, 255, 255, 0.6);
+  letter-spacing: 0.5px;
+}
+
+.garden-folder-item:hover,
+.garden-tag-item:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+}
+
+.garden-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.garden-tag-item {
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.garden-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.garden-legend-item {
+  font-size: 9px;
+  color: rgba(255, 255, 255, 0.3);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ── Main area ── */
+.garden-main {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.garden-canvas-wrap {
+  width: 100%;
+  height: 100%;
+}
+
+.garden-canvas-wrap canvas {
+  display: block;
+}
+
+/* ── Info panel (hover) ── */
+.garden-info-panel {
+  position: absolute;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 15;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(12px);
+  padding: 14px 22px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  max-width: 420px;
+  pointer-events: none;
+  text-align: center;
+}
+
+.garden-info-panel h3 {
+  font-size: 15px;
+  margin-bottom: 4px;
+  letter-spacing: 1.5px;
+  font-weight: 600;
+}
+
+.garden-info-folder {
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  opacity: 0.6;
+  margin-bottom: 4px;
+}
+
+.garden-info-desc {
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.45);
+  margin-top: 6px;
+  line-height: 1.5;
+  letter-spacing: 0.3px;
+}
+
+.garden-info-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.garden-info-tag {
+  font-size: 9px;
+  padding: 2px 8px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.06);
+  letter-spacing: 1px;
+}
+
+.garden-info-links {
+  font-size: 9px;
+  color: rgba(255, 255, 255, 0.3);
+  margin-top: 6px;
+  letter-spacing: 1px;
+}
+
+.garden-info-hint {
+  font-size: 8px;
+  color: rgba(255, 140, 66, 0.5);
+  margin-top: 8px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* ── Note preview panel (click) ── */
+.garden-note-preview {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 400px;
+  height: 100%;
+  background: rgba(8, 8, 16, 0.95);
+  backdrop-filter: blur(16px);
+  border-left: 1px solid rgba(255, 255, 255, 0.1);
+  z-index: 20;
+  overflow-y: auto;
+  padding: 24px;
+}
+
+.garden-preview-close {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  font-size: 18px;
+  cursor: pointer;
+  color: rgba(255, 255, 255, 0.4);
+  transition: color 0.2s;
+  z-index: 21;
+}
+
+.garden-preview-close:hover {
+  color: #ff8c42;
+}
+
+.garden-preview-content h2 {
+  font-size: 18px;
+  letter-spacing: 2px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.garden-preview-meta {
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.35);
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.garden-preview-body {
+  font-size: 13px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.garden-preview-body h1,
+.garden-preview-body h2,
+.garden-preview-body h3,
+.garden-preview-body h4 {
+  color: rgba(255, 255, 255, 0.85);
+  margin-top: 16px;
+  margin-bottom: 8px;
+}
+
+.garden-preview-body ul,
+.garden-preview-body ol {
+  padding-left: 20px;
+}
+
+.garden-preview-body li {
+  margin-bottom: 4px;
+}
+
+.garden-preview-body code {
+  background: rgba(255, 255, 255, 0.06);
+  padding: 1px 4px;
+  border-radius: 3px;
+  font-size: 12px;
+}
+
+.garden-preview-body blockquote {
+  border-left: 2px solid rgba(255, 140, 66, 0.4);
+  padding-left: 12px;
+  color: rgba(255, 255, 255, 0.5);
+  margin: 8px 0;
+}
+
+.garden-open-btn {
+  display: block;
+  margin: 20px auto 0;
+  background: rgba(255, 140, 66, 0.15);
+  border: 1px solid rgba(255, 140, 66, 0.4);
+  color: #ff8c42;
+  padding: 8px 24px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: all 0.3s;
+}
+
+.garden-open-btn:hover {
+  background: rgba(255, 140, 66, 0.3);
+  border-color: #ff8c42;
+}
+
+/* Scrollbar styling */
+.garden-sidebar::-webkit-scrollbar,
+.garden-note-preview::-webkit-scrollbar {
+  width: 4px;
+}
+
+.garden-sidebar::-webkit-scrollbar-track,
+.garden-note-preview::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.garden-sidebar::-webkit-scrollbar-thumb,
+.garden-note-preview::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 2px;
+}

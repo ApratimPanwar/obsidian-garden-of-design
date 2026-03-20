@@ -1,0 +1,9 @@
+{
+  "id": "garden-of-design",
+  "name": "Garden of Design",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Visualize your Obsidian notes as a 3D garden. Browse notes by clicking trees, see connections between linked notes.",
+  "author": "Apratim Panwar",
+  "isDesktopOnly": true
+}
