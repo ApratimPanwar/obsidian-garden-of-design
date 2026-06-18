@@ -1,9 +1,11 @@
 {
   "id": "garden-of-design",
   "name": "Garden of Design",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "minAppVersion": "1.0.0",
-  "description": "Visualize your Obsidian notes as a 3D garden. Browse notes by clicking trees, see connections between linked notes.",
+  "description": "Visualize your Obsidian vault as an interactive 3D garden — notes appear as glowing trees, wiki-links as arcs. Click nodes to read, follow links, search with Ctrl+K, go fullscreen.",
   "author": "Apratim Panwar",
+  "authorUrl": "https://github.com/ApratimPanwar",
+  "fundingUrl": "",
   "isDesktopOnly": true
 }
